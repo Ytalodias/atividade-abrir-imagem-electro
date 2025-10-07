@@ -1,0 +1,17 @@
+{
+  "name": "photo-viewer-lite",
+  "version": "1.0.0",
+  "main": "main.js",
+"scripts": {
+  "start": "electron ."
+}
+,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^38.2.1",
+    "electron-nightly": "^40.0.0-nightly.20251003"
+  }
+}
